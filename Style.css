@@ -1,7 +1,27 @@
 body {
-    color:#7016db;
+    color:#da514e;
     text-align:center;
     font-size: 20px;
+    font-weight: 500;
     line-height: 1.2;
     font-family: "Gluten", cursive;
+    background-color: #E8DED0;
+}
+
+    .navbutton {
+        background-color: #da514e;
+    }
+
+a:link{
+    color:#E8DED0;
+    text-decoration: none;
+}
+
+a:hover{
+    color: #fff9ed;
+    text-decoration: underline;
+}
+    
+a:visited{
+color: #d4b5a1;
 }
