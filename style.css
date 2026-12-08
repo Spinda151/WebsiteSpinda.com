@@ -1,19 +1,33 @@
 body {
-    color:#da514e;
+    color:#B12825;
     text-align:center;
     font-size: 20px;
     font-weight: 500;
     line-height: 1.2;
     font-family: "Gluten", cursive;
-    background-color: #E8DED0;
+    background-color: #EEE7DD;
+}
+
+.centergroup{
+    margin-left: auto;
+    margin-right: auto;
+    width: fit-content;
 }
 
     .navbutton {
-        background-color: #da514e;
+        background-color: #B12825;
+        width:300px;
+        border-radius: 100px;
+        border-color: black;
+        border-style: solid;
+        border-width: 4px;
+        
+        display:inline-block
+        
     }
 
 a:link{
-    color:#E8DED0;
+    color:#EEE7DD;
     text-decoration: none;
 }
 
