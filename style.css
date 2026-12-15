@@ -1,41 +1,41 @@
 body {
-    color:#B12825;
-    text-align:center;
+    color: #b12825;
+    text-align: center;
     font-size: 20px;
     font-weight: 500;
     line-height: 1.2;
     font-family: "Gluten", cursive;
-    background-color: #EEE7DD;
+    background-color: #eee7dd;
 }
 
-.centergroup{
+.centergroup {
     margin-left: auto;
     margin-right: auto;
     width: fit-content;
 }
 
-    .navbutton {
-        background-color: #B12825;
-        width:300px;
-        border-radius: 100px;
-        border-color: black;
-        border-style: solid;
-        border-width: 4px;
-        
-        display:inline-block
-        
-    }
+.navbutton {
+    background-color: #b12825;
+    width: 300px;
+    border-radius: 100px;
+    border-color: black;
+    border-style: solid;
+    border-width: 4px;
 
-a:link{
-    color:#EEE7DD;
+    display: inline-block;
+}
+
+a:link {
+    color: #eee7dd;
     text-decoration: none;
 }
 
-a:hover{
+a:hover {
     color: #fff9ed;
     text-decoration: underline;
 }
-    
-a:visited{
-color: #d4b5a1;
+
+a:visited {
+    color: #d4b5a1;
 }
+
